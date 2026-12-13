@@ -1,0 +1,23 @@
+{
+  "name": "first-project",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "atomize": "atomizer -o ./dist/output.css --watch index.html"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/smirnovalicee/first-project.git"
+  },
+  "keywords": [],
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/smirnovalicee/first-project/issues"
+  },
+  "homepage": "https://github.com/smirnovalicee/first-project#readme",
+  "dependencies": {
+    "atomizer": "^3.30.0"
+  }
+}
